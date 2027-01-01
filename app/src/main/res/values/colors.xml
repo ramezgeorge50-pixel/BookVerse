@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand colors -->
+    <color name="brand_primary">#245C4F</color>
+    <color name="brand_primary_dark">#174438</color>
+    <color name="brand_secondary">#A6BFA8</color>
+    <color name="brand_tertiary">#D6A66B</color>
+
+    <!-- Light theme -->
+    <color name="background_light">#F8F7F2</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant_light">#EAEDE7</color>
+    <color name="text_primary_light">#202820</color>
+    <color name="text_secondary_light">#68736A</color>
+    <color name="outline_light">#D5DDD5</color>
+
+    <!-- Dark theme -->
+    <color name="background_dark">#121A16</color>
+    <color name="surface_dark">#1B2721</color>
+    <color name="surface_variant_dark">#29382F</color>
+    <color name="text_primary_dark">#F1F4EF</color>
+    <color name="text_secondary_dark">#B6C2B8</color>
+    <color name="outline_dark">#405247</color>
+
+    <!-- Status colors -->
+    <color name="success">#347A55</color>
+    <color name="error">#BA3D3D</color>
+    <color name="warning">#B77927</color>
+
 </resources>

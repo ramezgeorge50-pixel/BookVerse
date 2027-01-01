@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen spacing -->
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+
+    <!-- Text -->
+    <dimen name="heading_large">28sp</dimen>
+    <dimen name="heading_medium">22sp</dimen>
+    <dimen name="body_large">16sp</dimen>
+    <dimen name="body_small">14sp</dimen>
+
+</resources>
