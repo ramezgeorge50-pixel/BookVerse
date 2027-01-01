@@ -1,17 +1,14 @@
+
 plugins {
     alias(libs.plugins.android.application)
 }
 
 android {
     namespace = "com.example.bookverse"
+
     compileSdk {
         version = release(37)
     }
-
-    buildFeatures {
-        viewBinding = true
-    }
-
 
     defaultConfig {
         applicationId = "com.example.bookverse"
@@ -30,6 +27,11 @@ android {
             }
         }
     }
+
+    buildFeatures {
+        viewBinding = true
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
@@ -39,13 +41,13 @@ android {
 dependencies {
 
     // AndroidX
-    implementation("androidx.appcompat:appcompat:1.7.1")
+    implementation(libs.appcompat)
+    implementation(libs.constraintlayout)
     implementation("androidx.core:core:1.17.0")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.1")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
 
     // Material Design
-    implementation("com.google.android.material:material:1.13.0")
+    implementation(libs.material)
 
     // Navigation Component
     implementation("androidx.navigation:navigation-fragment:2.10.2")
@@ -66,15 +68,13 @@ dependencies {
     implementation("io.reactivex.rxjava3:rxjava:3.1.12")
     implementation("io.reactivex.rxjava3:rxandroid:3.0.2")
 
-    // Lottie animations
+    // Lottie
     implementation("com.airbnb.android:lottie:6.7.1")
 
-
-    implementation(libs.activity.ktx)
-    implementation(libs.appcompat)
-    implementation(libs.constraintlayout)
-    implementation(libs.material)
+    // Unit testing
     testImplementation(libs.junit)
-    androidTestImplementation(libs.espresso.core)
+
+    // Android instrumentation testing
     androidTestImplementation(libs.ext.junit)
+    androidTestImplementation(libs.espresso.core)
 }
