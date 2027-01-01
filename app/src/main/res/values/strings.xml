@@ -12,4 +12,10 @@
     <string name="profile">Profile</string>
     <string name="search_books">Search books</string>
     <string name="see_all">See all</string>
+
+    <string name="onboarding_title">Welcome to BookVerse</string>
+    <string name="onboarding_description">Discover books that match your interests. First, tell us what you love reading.</string>
+    <string name="choose_genres">Choose your favorite genres</string>
+    <string name="get_started">Get Started</string>
+    <string name="select_at_least_one_genre">Please select at least one genre</string>
 </resources>
