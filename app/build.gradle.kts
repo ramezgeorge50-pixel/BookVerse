@@ -1,6 +1,7 @@
 
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -45,6 +46,7 @@ dependencies {
     implementation(libs.constraintlayout)
     implementation("androidx.core:core:1.17.0")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
+    implementation(libs.firebase.auth)
 
     // Material Design
     implementation(libs.material)
@@ -73,6 +75,10 @@ dependencies {
 
     // Unit testing
     testImplementation(libs.junit)
+
+
+    // Import the Firebase BoM
+    implementation(platform("com.google.firebase:firebase-bom:35.3.0"))
 
     // Android instrumentation testing
     androidTestImplementation(libs.ext.junit)

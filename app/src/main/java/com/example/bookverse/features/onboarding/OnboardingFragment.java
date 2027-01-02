@@ -66,7 +66,6 @@ public class OnboardingFragment extends Fragment {
 
         if (selectedGenres.isEmpty()) {
             Snackbar.make(requireView(), "Please select at least one genre", Snackbar.LENGTH_SHORT).show();
-
             return;
         }
 
@@ -79,6 +78,6 @@ public class OnboardingFragment extends Fragment {
 
         NavController navController = Navigation.findNavController(requireView());
 
-        navController.navigate(R.id.action_onboardingFragment_to_homeFragment);
+        navController.navigate(R.id.action_onboardingFragment_to_authChoiceFragment);
     }
 }
